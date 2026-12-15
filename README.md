@@ -1,4 +1,4 @@
-# Error-file-haproxy-Red-Hat-Openshift
+# Error file haproxy Red Hat Openshift
 Troubleshooting to install openshift
 
 When you try to install openshift and see that the master nodes are NotReady, check inside the master nodes to see if the HAProxy file is there.
